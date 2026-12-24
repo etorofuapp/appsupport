@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lazy Diary — 技术支持</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --text: #1c1f24;
+      --muted: #57606a;
+      --accent: #3b82f6;
+      --border: #d0d7de;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: var(--text);
+      background: var(--bg);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 28px;
+    }
+    h1 { margin: 0 0 6px; line-height: 1.3; }
+    h2 { margin-top: 32px; line-height: 1.3; }
+    .meta { color: var(--muted); font-size: 0.95rem; margin: 0; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .card p { margin: 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Lazy Diary — 技术支持</h1>
+    <p class="meta">版本 1.12 · 更新于 2026 年 12 月 24 日</p>
+  </header>
+
+  <section>
+    <p>
+      欢迎访问 Lazy Diary 支持页面。以下整理了本地存储、备份恢复、订阅管理与自定义菜单的常见问题及联系方式。
+    </p>
+  </section>
+
+  <h2>常见问题</h2>
+
+  <div class="card">
+    <h3>日记数据保存在哪里？</h3>
+    <p>
+      所有日记条目、自定义菜单、附件与备份均保存在您的设备本地（或您主动导出的文件夹中），不会上传至开发者服务器。
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>如何备份与恢复数据？</h3>
+    <p>
+      前往<strong>设置 > 备份</strong>导出备份包（<code>.dbbackup</code> / <code>.sqlite</code> 数据库与 <code>.zip</code> 附件压缩包）。
+      更换设备或重装后，点击<strong>恢复</strong>选择备份文件即可。卸载应用会清除沙盒内数据，请务必定期保留备份。
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>如何管理或恢复订阅？</h3>
+    <p>
+      可选订阅由 Apple 通过 App Store 处理。您可随时在<strong>iPhone 设置 > Apple 账户 > 订阅</strong>中管理或取消；
+      在同账号新设备上可通过<strong>设置 > 订阅 > 恢复购买</strong>同步权益。
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>可以自定义下拉菜单和分类吗？</h3>
+    <p>
+      可以。在<strong>设置 > 菜单构建器</strong>中可为 Health、Life、Social、Reminders 创建或追加选项（每个下拉最多 10 项），并随时控制是否在主页启用。
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>在哪里查看隐私政策与第三方许可？</h3>
+    <p>
+      可查阅<a href="./privacy-zh.html">隐私政策</a>；MIT 与 CC BY 4.0 等数据集署名可在应用内<strong>设置 > 条款与许可</strong>查看。
+    </p>
+  </div>
+
+  <h2>联系我们</h2>
+  <p>
+    反馈问题或建议时，请附上 iOS 版本、设备型号与版本号（v1.12）：
+  </p>
+  <p>
+    <strong>邮箱：</strong> <a href="mailto:etorofuappworker@gmail.com">etorofuappworker@gmail.com</a>
+  </p>
+
+  <footer>
+    <p>© 2026 Lazy Diary · <a href="./privacy-zh.html">隐私政策</a></p>
+  </footer>
+</body>
+</html>
