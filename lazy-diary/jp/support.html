@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lazy Diary — サポート</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --text: #1c1f24;
+      --muted: #57606a;
+      --accent: #3b82f6;
+      --border: #d0d7de;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      line-height: 1.7;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: var(--text);
+      background: var(--bg);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 28px;
+    }
+    h1 { margin: 0 0 6px; line-height: 1.3; }
+    h2 { margin-top: 32px; line-height: 1.3; }
+    .meta { color: var(--muted); font-size: 0.95rem; margin: 0; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .card p { margin: 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Lazy Diary — サポート</h1>
+    <p class="meta">バージョン 1.12 · 2026年12月24日更新</p>
+  </header>
+
+  <section>
+    <p>
+      Lazy Diary のサポートページです。ローカル保存、バックアップと復元、サブスクリプション、カスタマイズに関する案内とお問い合わせ先を掲載しています。
+    </p>
+  </section>
+
+  <h2>よくある質問</h2>
+
+  <div class="card">
+    <h3>日記データはどこに保存されますか？</h3>
+    <p>
+      日記、メニュー設定、添付ファイル、バックアップは端末内（または書き出したフォルダ）に保存され、開発者サーバーへは送信されません。
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>バックアップと復元の手順は？</h3>
+    <p>
+      <strong>設定 > バックアップ</strong>からバックアップ（<code>.dbbackup</code> / <code>.sqlite</code> と <code>.zip</code>）を書き出せます。
+      復元時は<strong>復元</strong>からファイルを選択してください。アンインストールでローカルデータは消えるため、定期的な保管をおすすめします。
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>サブスクリプションの管理・復元方法は？</h3>
+    <p>
+      App Store 経由のサブスクリプションは<strong>iPhone の設定 > Apple Account > サブスクリプション</strong>から管理・解約できます。
+      同一アカウントでの復元は<strong>設定 > サブスクリプション > 購入を復元</strong>から行えます。
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>ドロップダウンやカテゴリはカスタマイズできますか？</h3>
+    <p>
+      はい。<strong>設定 > メニュービルダー</strong>で Health、Life、Social、Reminders の選択肢（各最大 10 件）を作成・追加し、メイン画面への表示を切り替えられます。
+    </p>
+  </div>
+
+  <div class="card">
+    <h3>プライバシーポリシーやライセンスはどこで確認できますか？</h3>
+    <p>
+      <a href="./privacy-ja.html">プライバシーポリシー</a>をご確認ください。MIT や CC BY 4.0 などの表記はアプリ内の<strong>設定 > 規約とライセンス</strong>からも確認できます。
+    </p>
+  </div>
+
+  <h2>お問い合わせ</h2>
+  <p>
+    不具合報告やご要望の際は、iOS のバージョン、端末機種、アプリ版（v1.12）を添えてご連絡ください：
+  </p>
+  <p>
+    <strong>メール：</strong> <a href="mailto:etorofuappworker@gmail.com">etorofuappworker@gmail.com</a>
+  </p>
+
+  <footer>
+    <p>© 2026 Lazy Diary · <a href="./privacy-ja.html">プライバシーポリシー</a></p>
+  </footer>
+</body>
+</html>
